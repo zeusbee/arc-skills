@@ -1,0 +1,4 @@
+interface:
+  display_name: "整洁代码评审"
+  short_description: "从代码契约、失败路径与测试出发，区分合并阻塞项和可选整洁建议"
+  default_prompt: "使用 $clean-code 评审当前变更，先给合并结论，再列有证据的问题、最小修法和验证情况。"

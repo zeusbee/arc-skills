@@ -1,0 +1,4 @@
+interface:
+  display_name: "保持行为的代码重构"
+  short_description: "定位难以修改的职责，建立行为基线，再用小步变更和契约测试验证重构"
+  default_prompt: "使用 $code-refactoring 重构我指定的代码，先明确要保持的行为，再分步修改并报告验证结果。"
