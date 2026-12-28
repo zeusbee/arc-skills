@@ -2,7 +2,7 @@
 
 简体中文 · [English](README.en.md)
 
-三个可以独立使用的 Codex Skill：`clean-code` 判断一项改动是否值得合并，`code-refactoring` 帮你在不改变行为的前提下修改实现，`ddd` 把业务规则落实到技术方案或可运行的项目中。
+ Skill：`clean-code` 判断一项改动是否值得合并，`code-refactoring` 帮你在不改变行为的前提下修改实现，`ddd` 把业务规则落实到技术方案或可运行的项目中。
 
 ## 选哪个 Skill？
 

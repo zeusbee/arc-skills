@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-Three independent Codex skills for three different decisions: `clean-code` helps you decide whether to merge a change, `code-refactoring` helps you change an implementation without changing its behavior, and `ddd` turns business rules into a design or a runnable project.
+ skills for three different decisions: `clean-code` helps you decide whether to merge a change, `code-refactoring` helps you change an implementation without changing its behavior, and `ddd` turns business rules into a design or a runnable project.
 
 ## Choose a skill
 
